@@ -1,0 +1,186 @@
+/* =========================
+   Mat-Fome - CSS Moderno
+========================= */
+
+/* -------- Reset básico -------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #fdfdfd;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* -------- Tipografia -------- */
+h1, h2, h3, h4, h5 {
+    font-weight: 700;
+    color: #ff6b35;
+}
+
+p, span, li {
+    font-weight: 400;
+    color: #555;
+}
+
+/* -------- Containers -------- */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* -------- Botões -------- */
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: linear-gradient(90deg, #ff6b35, #ff854f);
+    color: #fff;
+    border: none;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(255,107,53,0.3);
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+.btn-secondary:hover {
+    background-color: #5a6268;
+}
+
+/* -------- Tabelas -------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+}
+
+th {
+    background-color: #ff6b35;
+    color: #fff;
+    padding: 12px 15px;
+    text-align: left;
+}
+
+td {
+    padding: 12px 15px;
+    vertical-align: middle;
+}
+
+tbody tr:hover {
+    background-color: #fff3f0;
+    transition: background 0.3s;
+}
+
+/* -------- Cards -------- */
+.card {
+    background-color: #fff;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* -------- Imagens -------- */
+img {
+    max-width: 100%;
+    border-radius: 12px;
+    display: block;
+}
+
+/* -------- Formulários -------- */
+input, select, textarea {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #ff6b35;
+    box-shadow: 0 0 8px rgba(255,107,53,0.3);
+    outline: none;
+}
+
+/* -------- Links -------- */
+a {
+    color: #ff6b35;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* -------- Rodapé -------- */
+footer {
+    background-color: #343a40;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-radius: 12px 12px 0 0;
+}
+
+/* -------- Layout Responsivo -------- */
+@media (max-width: 768px) {
+    .btn {
+        padding: 10px 16px;
+        font-size: 0.9rem;
+    }
+
+    table th, table td {
+        padding: 8px 10px;
+        font-size: 0.9rem;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+}
+
+/* -------- Extras -------- */
+.shadow-sm {
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1) !important;
+}
+
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+.text-left { text-align: left; }
+
+.transition-all {
+    transition: all 0.3s ease;
+}
